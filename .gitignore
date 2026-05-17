@@ -1,0 +1,7 @@
+.VSCodeCounter
+
+dist
+
+.env
+
+node_modules
