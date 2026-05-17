@@ -1,4 +1,4 @@
-# Live Tree Backend
+# Live Tree Backend Example
 A collaborative category tree management system with locking, operation queue, change detection, and real‑time WebSocket updates.
 
 ## Features
@@ -28,8 +28,8 @@ npm or yarn
 
 ### Clone the repository
 ```bash
-git clone https://github.com/your-repo/live-tree-backend.git
-cd live-tree-backend
+git clone https://github.com/pmka99/livetree-node-server-example.git
+cd livetree-node-server-example
 ```
 
 ### Install dependencies
