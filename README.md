@@ -1,20 +1,20 @@
-# Live Tree Backend Example
+# 🌳 Live Tree Backend
 A collaborative category tree management system with locking, operation queue, change detection, and real‑time WebSocket updates.
 
-## Features
-Tree CRUD – create, update, move, soft‑delete nodes and entire subtrees
+## ✨ Features
+✅ Tree CRUD – create, update, move, soft‑delete nodes and entire subtrees
 
-Collaborative Lock – only one user can edit the tree at a time (auto‑expiry, renewal)
+✅ Collaborative Lock – only one user can edit the tree at a time (auto‑expiry, renewal)
 
-Operation Queue – sequential write operations with 200ms delay for consistency
+✅ Operation Queue – sequential write operations with 200ms delay for consistency
 
-Change Detection – compare documents between two timestamps using createdAt, updatedAt, deletedAt
+✅ Change Detection – compare documents between two timestamps using createdAt, updatedAt, deletedAt
 
-WebSocket Real‑time – broadcast tree changes and lock status to all connected clients
+✅ WebSocket Real‑time – broadcast tree changes and lock status to all connected clients
 
-Automatic TTL Cleanup – soft‑deleted records are automatically removed after 7 days
+✅ Automatic TTL Cleanup – soft‑deleted records are automatically removed after 7 days
 
-MongoDB Optimised – proper indexes, lean queries, and support for simple transactions
+✅ MongoDB Optimised – proper indexes, lean queries, and support for simple transactions
 
 ## Prerequisites
 Node.js ≥ 18
@@ -24,12 +24,12 @@ MongoDB ≥ 5 (local or cloud)
 npm or yarn
 
 
-## Installation & Setup
+## 📦🚀 Installation & Setup
 
 ### Clone the repository
 ```bash
-git clone https://github.com/pmka99/livetree-node-server-example.git
-cd livetree-node-server-example
+git clone https://github.com/your-repo/live-tree-backend.git
+cd live-tree-backend
 ```
 
 ### Install dependencies
@@ -67,7 +67,7 @@ WebSocket: ws://localhost:3001
 |NODE_ENV |	Environment (development / production) |	development |
 |MONGODB_URI |	MongoDB connection string |	mongodb://127.0.0.1:27017/test |
 
-## Project Structure
+## 📁 Project Structure
 ```text
 src/
 ├── dto/                # Data Transfer Objects (types)
@@ -290,7 +290,7 @@ Broadcasts nodes:change triggered by operationQueue (not inside route handlers)
 
 Heartbeat (ping/pong) every 30 seconds to detect dead connections
 
-## Development & Contribution
+## 🤝 Development & Contribution
 Fork the repository.
 
 Create a feature branch (git checkout -b feature/amazing-feature).
@@ -301,10 +301,12 @@ Push to the branch (git push origin feature/amazing-feature).
 
 Open a Pull Request.
 
-## License
-Distributed under the MIT License.
+## 📄 License
+MIT © Mohammad Karimi (https://github.com/pmka99)
 
-## Contact
+## 📞 Contact
 For questions or suggestions, please open an issue on GitHub or contact the maintainer.
+[![GitHub](https://img.shields.io/badge/GitHub-pmka99-181717?logo=github&style=flat-square)](https://github.com/pmka99)
+[![Email](https://img.shields.io/badge/Email-mohammad.karimi.wrk%40gmail.com-D14836?logo=gmail&style=flat-square)](mailto:mohammad.karimi.wrk@gmail.com)
 
 Happy coding! 🚀
